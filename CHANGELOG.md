@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Unreleased
+
+- Stopped publishing to CocoaPods trunk, which is now read-only. Use SPM or Carthage.
+
 ## 4.0.0
 
  * Batch Firebase Dispatcher now requires iOS 15.0 or higher
