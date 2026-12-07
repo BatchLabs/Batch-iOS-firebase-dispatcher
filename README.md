@@ -24,7 +24,7 @@ You can find a guide explaining how to use the reported events [here](https://he
 
 ## CocoaPods
 
-CocoaPods trunk is read-only: 3.2.0 is the last version published there. New versions are only available through SPM or Carthage.
+CocoaPods trunk is read-only: 3.2.0 is the last version published there. Use SPM instead.
 
 ```
 pod 'BatchFirebaseDispatcher'
